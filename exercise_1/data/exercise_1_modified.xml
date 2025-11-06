@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<note status="urgent">
+  <to priority="high" type="meeting_notes">Professor</to>
+  <from>Nisha</from>
+  <heading> Updated Reminder</heading>
+  <body>Meeting rescheduled to 9:30 AM. Please join on time</body>
+  <must_bring>Laptop, charger, and badge</must_bring>
+  <location>Room 210, Innovation Center</location>
+  <agenda>Yesterday updates; Today plan; Blockers</agenda>
+</note>
